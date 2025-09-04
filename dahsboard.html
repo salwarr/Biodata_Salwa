@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .navbar{
+            font-family: 'Poppins', sans-serif;
+            position: fixed;
+            top:0; left:0; right:0;
+            z-index: 1000;
+              scroll-behavior: smooth;
+            scroll-padding-top: 6rem;
+            overflow-x: hidden;
+
+        }
+        .costum-navbar{
+          background-color: pink;
+        }
+
+        .profile{
+
+         background: linear-gradient(135deg, #f8cdda, #f1a7f1); /* gradasi pink ungu */
+        color: #333;
+        }
+
+         .profile .content{
+          display: flex;
+          justify-content: space-between;
+         gap: 2rem;
+         max-width: 1000px;
+         margin: 0 auto;
+       
+         }
+
+         .profile .about h2 {
+          color: #b11356;
+            }
+
+        .profile .about p {
+          font-size: 1.1rem;
+          line-height: 1.8;
+          color: #333;
+        }
+
+        .profile-img {
+          max-width: 220px; /* batasi lebarnya */
+  width: 100%;
+  height: auto;
+  border: 5px solid white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);}
+
+  .card-group{
+    display: flex;
+  }
+
+.col .card-body .bg-soft-red{
+  background-color: #f8d7da; /* merah muda lembut */
+  color: #842029; /* teks lebih gelap biar kebaca */
+}
+
+.col .card-body .bg-soft-blue {
+   background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  color: #fff;
+}
+
+.col .card-body .bg-soft-green {
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  color: #333;
+}
+
+.col .card-body .bg-soft-gray {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #fff;
+}
+
+.timeline{
+  position: relative;
+  margin-left: 30px;
+  border-left: 3px solid #dee2e6;
+  padding-left: 20px;
+}
+
+.timeline-item{
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.timeline-dot{
+  position: absolute;
+  left: -11px;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background: #ff6f91;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+/* .timeline-content {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+} */
+
+.timeline-content{
+  background:#f8f9fa;
+  padding:15px ;
+  border-radius: 10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1) ;
+}
+
+
+/* Contact */
+
+.contact-section h2{
+  font-weight: bold;
+  color: #333;
+}
+
+.contact-section p {
+  color: #555;
+}
+
+
+.contact-section .card {
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.contact-section .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+
+
+          
+        
+
+
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg costum-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Salwa</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#profile">Profile</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#school">School</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#carrier">Carrier</a>
+        </li>
+        <li class="nav-item">
+           <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="profile" class="profile py-5">  
+  <div class="container">
+  <div class="row align-items-center">
+
+    <div class="col-md-7">
+    <div class="about">
+      <h2 class="fw-bold mb-3">About Me</h2>
+      <p class="lead">Saya adalah Fresh Graduate Teknik Informatika di Sekolah Tinggi Teknologi (STITEK) Bontang meraih kelulusan dengan IPK 3,85/4,00. Berpengalaman pada bidang administrasi dan dapat mengoperasikan Microsoft Office, 
+        Canva dan Google Sheet. Mampu berkomunikasi dengan baik dan berkerja sama dengan Tim, 
+        dan saya selalu terbuka untuk mempelajari hal baru.</p>
+
+        
+<div class="text-center mt-3" >
+  <button class="btn btn-danger">Know More About Me</button>
+</div>
+    </div>
+    </div>
+
+    <div class="col-md-2 d-flex justify-content-center align-items-center">
+      <img src="images/Foto Salwa Rahmatika.jpg" alt="Foto Profile" class="img-fluid rounded-4 shadow-lg profile-img">
+    </div>
+      
+  </div>
+</div>
+</section>
+
+
+<section class="school" id="school">
+  <div class="container">
+      <div class="card mt-3 text-center bg-light py-3 fw-bold">RIWAYAT PENDIDIKAN</div>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4">
+  
+        <div class="col">
+      <div class="card-body">
+        <div class="card text-black bg-soft-green mb-3 mt-3">
+        <div class="card-header">Sekolah Dasar</div>
+            <div class="card-body">
+              <h5 class="card-title">SD NEGERI 12</h5>
+              <p class="card-text">SD dimulai dari tahun 2006-2012</p>
+            </div>
+          </div>
+      </div>
+      </div>
+
+        <div class="col">
+      <div class="card-body">
+        <div class="card text-black bg-soft-green mb-3 mt-3">
+        <div class="card-header">Sekolah Menengah Pertama</div>
+            <div class="card-body">
+              <h5 class="card-title">SMPN 1 PSP</h5>
+              <p class="card-text">sMP Dimulai dari tahun 2013-2015</p>
+            </div>
+          </div>
+      </div>
+      </div>
+
+        <div class="col">
+      <div class="card-body">
+        <div class="card text-black bg-soft-red mb-3 mt-3">
+        <div class="card-header">Sekolah Menengah Atas</div>
+            <div class="card-body">
+              <h5 class="card-title">SMANDUPLUS</h5>
+              <p class="card-text">SMA Dimulai dari tahun 2015-2018</p>
+            </div>
+          </div>
+      </div>
+      </div>
+
+        <div class="col">
+      <div class="card-body">
+        <div class="card text-black bg-soft-red mb-3 mt-3">
+        <div class="card-header">Kuliah</div>
+            <div class="card-body">
+              <h5 class="card-title">STITEK Bontang</h5>
+              <p class="card-text">Kuliah dimulai dari tahun 2018-2022</p>
+            </div>
+          </div>
+      </div>
+      </div>
+</div>
+</div>
+  </div>
+</section>
+
+<!-- Section Carrier -->
+
+<section id="carrier" class="py-5">
+  <div class="container">
+    <div class="card mt-3 text-center bg-light py-3 fw-bold">PERJALANAN KARIR</div>
+
+    <div class="timeline mt-4">
+
+      <!-- item 1  -->
+
+      <div class="timeline-item">
+       <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h5 class="fw-bold text primary">PT TMLEnergy</h5>
+          <small class="text-muted">Project Administration |  Oktober 2018 - Juni 2019</small>
+          <ul type="circle">
+           <li> Mengelolah data lapangan menjadi sebuh informasi yang disajikan di dalam laporan harian</li>
+            <li>Mengelolah data kehadiran karyawan lokal dan melakukan rekapitulasi untuk penggajian karyawan lokal. </li>
+          </ul>
+        </div>
+      </div>
+
+
+       <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h5 class="fw-bold text-success">PT. Pupuk Kalimantan Timur </h5>
+          <small class="text-muted">Intership Trainee | Juli 2019 - Januari 2020</small>
+          <ul type="circle">
+        <li>Mengelolah data barang masuk dan barang keluar pada gudang penyimpanan</li> 
+        <li> Melakukan distribusi dan penataan barang di dalam gudang penyimpanan</li> 
+        </ul>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h5 class="fw-bold text-warning">Sekolah Tinggi Teknologi (STITEK) Bontang </h5>
+          <small class="text-muted">Intership Trainee | Februari 2020 - September 2020 </small>
+          <ul type="circle">
+        <li>Mengelolah data calon mahasiswa seperti kelengkapan berkas admininstrasi </li> 
+        <li> Memberikan pelayanan kepada calon pendaftarn dengan memberi penjelasan terkait dengan kampus dan informasi lainnya </li> 
+        </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h5 class="fw-bold text-info">Sekolah Tinggi Teknologi (STITEK) Bontang </h5>
+          <small class="text-muted">Staff Administration | Februari 2022 - November 2022 </small>
+          <ul type="circle">
+        <li>Mengelolah dan menganalisis data mahasiswa jurusan teknik informatika dengan menggunakan Google Sheet</li> 
+        <li> Membantu ketua program studi berkoordinasi dengan bagian akademik kampus berkaitan dengan akademik dan program studi seperti koordinasi jadwal perkuliahan. </li> 
+        <li>Membantu Ketua program studi dalam menjadwalkan ujian TA ( Tugas Akhir) mahasiswa.</li>
+        <li>Melakukan rekapitulasi mengajar dosen dengan menggunakan google sheet.</li>
+        <li>Mendistribusikan segala bentuk surat pemberitahuan berkaitan pelaksanaan proses perkuliahan dan kepentingan program studi lainnya. </li>
+        </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="contact" class="contact-section py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-4">Hubungi Saya</h2>
+    <p class="mb-5">Kalau ada pertanyaan atau kerja sama, bisa langsung hubungi lewat kontak berikut ya 👇</p>
+  </div>
+
+  <div class="row justify-content-center">
+    <div class="col-md-4 mb-3">
+      <div class="card shadow-sm p-3">
+         <i class="fas fa-envelope fa-2x mb-3 text-info"></i>
+         <h5>Email</h5>
+         <p>salwarinaldy.k@gmail.com</p>
+      </div>
+      </div>
+
+ <div class="col-md-4 mb-3">
+  <div class="card shadow-sm p-3"><i class="fab fa-whatsapp fa-2x mb-3 text-success"></i>
+         <h5>WhatsApp</h5>
+         <p>082353862733</p>
+  </div>
+  </div>
+
+
+
+  
+</div>
+
+</section>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>    
+</body>
+</html>
